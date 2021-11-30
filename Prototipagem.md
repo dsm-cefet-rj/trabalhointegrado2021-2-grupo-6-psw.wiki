@@ -16,6 +16,7 @@ A opção “Prova Discursiva é bastante semelhante a opção “Iniciar Simula
 * Manutenção de Questões Discursivas (CRUD)
 * 
 ### Entidades
+* Usuário
 * Ranking
 * Assinatura
 * Exame Objetivo
