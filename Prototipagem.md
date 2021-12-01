@@ -26,14 +26,15 @@ A opção “Prova Discursiva é bastante semelhante a opção “Iniciar Simula
 * Exame Objetivo
 * Exame Discursivo
 ### Protótipos de Telas
-* Menu
-[[/trabalhointegrado2021-2-grupo-6-psw/Telas/Menu.png]]
-* Perfil
-
-* Customizar Simulado
-
-* Exame Simulado
-
-* Customizar Discursiva
-
-* Exame Discursivo
+* **Menu**  <br>
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/Menu.png]]
+* **Perfil** <br>
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/Perfil.png]]
+* **Customizar Simulado** <br>
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/CusSim.png]]
+* **Exame Simulado** <br>
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/Sim.png]]
+* **Customizar Discursiva** <br>
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/CusDisc.png]]
+* **Exame Discursivo** <br>
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/Disc.png]]
