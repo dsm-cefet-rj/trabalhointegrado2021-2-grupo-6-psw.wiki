@@ -14,6 +14,8 @@ A opção “Prova Discursiva é bastante semelhante a opção “Iniciar Simula
 ### Casos de Uso
 * Manutenção de Questões Objetivas (CRUD)
 * Manutenção de Questões Discursivas (CRUD)
+* Manutenção de Notas (CRUD)
+* Visualizar Ranking
 * Criar Prova Discursiva
 * Criar Prova Objetiva
 * Relatório de Prova
