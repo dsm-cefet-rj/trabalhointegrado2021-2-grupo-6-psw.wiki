@@ -1,5 +1,5 @@
 # SimulaFácil
-O SimulaFácil é um aplicativo voltado a estudantes de vestibular que se propõe a entregar uma fácil e pratica maneira de realizar provas objetivas e discursivas.
+O SimulaFácil é um aplicativo voltado a estudantes de vestibular que se propõe a entregar uma rápida e pratica maneira de realizar provas objetivas e discursivas.
 ## Business Case
 No atual sistema educacional brasileiro, o acesso a graduação, bolsas ou colégios especializados está fortemente ligado a “cultura do vestibular”,
 que se encontra claramente presente na maior parte da vida dos estudantes, estejam estes próximos a temporada de vestibular ou não.
