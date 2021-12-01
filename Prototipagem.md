@@ -27,7 +27,7 @@ A opção “Prova Discursiva é bastante semelhante a opção “Iniciar Simula
 * Exame Discursivo
 ### Protótipos de Telas
 * Menu
-[[/Telas/Menu.png]]
+[[/trabalhointegrado2021-2-grupo-6-psw/Telas/Menu.png]]
 * Perfil
 
 * Customizar Simulado
