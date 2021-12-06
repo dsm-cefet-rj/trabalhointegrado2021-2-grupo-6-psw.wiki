@@ -10,5 +10,20 @@
 | Relatório de Prova | | | | CR | |
 
 ## Matriz Perfil x Funcionalidade
-
+| Funcionalidade | Aluno | Administrador |
+| -------------- | ----- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 ## Prioridade dos Requisitos
