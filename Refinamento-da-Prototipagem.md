@@ -13,18 +13,18 @@
 | Funcionalidade | Aluno | Administrador |
 | -------------- | ----- | ------------- |
 | Criar Questão | | X |
-| Ler Questão | | |
-| Atualizar Questão | | |
-| Deletar Questão | | |
-| Criar Exame | | |
-| Ler Exame | | |
-| Atualizar Exame | | |
-| Deletar Exame | | |
-| Criar Nota | | |
-| Ler Nota | | |
-| Atualizar Nota | | |
-| Deletar Nota | | |
-| Visualizar Ranking | | |
-| Relatório de Prova | | |
+| Ler Questão | | X |
+| Atualizar Questão | | X |
+| Deletar Questão | | X |
+| Criar Exame | | X |
+| Ler Exame | | X |
+| Atualizar Exame | | X |
+| Deletar Exame | | X |
+| Criar Nota | | X |
+| Ler Nota | | X |
+| Atualizar Nota | | X |
+| Deletar Nota | | X |
+| Visualizar Ranking | | X |
+| Relatório de Prova | | X |
 
 ## Prioridade dos Requisitos
