@@ -3,11 +3,11 @@
 
 | Funcionalidade  |  Usuário  | Ranking | Assinatura | Exame | Questão |
 | --------------- | --------- | ---|--- | ---|--- |
-| Manutenção de Questões | Célula de conteúdo |--- | ---|--- |--- |
-| Manutenção de Exames | Célula de conteúdo | ---| ---| ---| ---|
-| Manutenção de Notas |--- |--- |--- |--- |--- |
-| Visualizar Ranking |--- |--- |--- |--- |--- | 
-| Relatório de Prova |--- | ---| ---|--- |--- |
+| Manutenção de Questões |--- |--- | ---|--- |CRUD |
+| Manutenção de Exames | --- | ---| ---| CRUD| ---|
+| Manutenção de Notas |--- |--- |--- | CRUD |--- |
+| Visualizar Ranking |--- | R |--- |--- |--- | 
+| Relatório de Prova |--- | ---| ---| CR |--- |
 
 ## Matriz Perfil x Funcionalidade
 
