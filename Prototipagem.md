@@ -33,3 +33,5 @@ A opção “Prova Discursiva é bastante semelhante a opção “Iniciar Simula
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/CusDisc.png]]
 * **Exame Discursivo** <br>
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/Disc.png]]
+* **Tela de Eventos**
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/Even.png]]
