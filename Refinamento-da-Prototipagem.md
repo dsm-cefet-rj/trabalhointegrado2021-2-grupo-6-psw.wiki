@@ -34,13 +34,15 @@
 2. Ler Questão
 3. Criar Exame
 4. Ler Exame
-5. Atualizar Questão
-6. Atualizar Exame
-7. Criar Nota
-8. Ler Nota
-9. Relatório de Prova
-10. Atualizar Nota
-11. Excluir Questão
-12. Visualizar Ranking
-13. Excluir Exame
-14. Excluir Nota
+5. Criar Exame
+6. Ler Exame
+7. Atualizar Questão
+8. Atualizar Exame
+9. Atualizar Exame
+10. Criar Nota
+11. Ler Nota
+12. Atualizar Nota
+13. Excluir Questão
+14. Excluir Exame
+15. Excluir Exame
+16. Excluir Nota
