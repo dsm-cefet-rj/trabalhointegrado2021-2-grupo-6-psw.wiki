@@ -12,19 +12,17 @@ Após o usuário se cadastrar para poder acessar o SimulaFácil, ele é redireci
 A opção “Prova Discursiva é bastante semelhante a opção “Iniciar Simulado”, porém suas customizações são baseadas em modelos de provas discursivas e ao iniciar a prova, ao invés de poder selecionar uma alternativa, o usuário poderá escrever uma resposta. Ao finalizar a prova, o usuário receberá as questões que fez junto de sua resposta e uma resposta oficial, fornecida pelo SimulaFácil, ele então terá de comparar as duas e classificar suas respostas como certas ou erradas. Após isso ele também vera sua pontuação e questões certas e erradas.
 ## Casos de Uso e Entidades
 ### Casos de Uso
-* Manutenção de Questões Objetivas (CRUD)
-* Manutenção de Questões Discursivas (CRUD)
+* Manutenção de Questões (CRUD)
+* Manutenção de Provas (CRUD)
 * Manutenção de Notas (CRUD)
 * Visualizar Ranking
 * Criar Prova Discursiva
 * Criar Prova Objetiva
 * Relatório de Prova
 ### Entidades
-* Usuário
-* Ranking
-* Assinatura
-* Exame Objetivo
-* Exame Discursivo
+* Evento
+* Exame
+* Questão
 ### Protótipos de Telas
 * **Menu**  <br>
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/Menu.png]]
