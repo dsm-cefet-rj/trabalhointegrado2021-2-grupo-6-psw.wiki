@@ -19,12 +19,15 @@
 | Ler Exame | X | X |
 | Atualizar Exame | | X |
 | Deletar Exame | | X |
+| Criar Evento | X | X |
+| Ler Evento | X | X |
+| Atualizar Evento | | X |
+| Deletar Evento | | X |
 | Criar Nota | | X |
 | Ler Nota | X | X |
 | Atualizar Nota | | X |
 | Deletar Nota | X | X |
-| Visualizar Ranking | X | X |
-| Relatório de Prova | X | X |
+
 
 ## Prioridade dos Requisitos
 1. Criar Questão
