@@ -6,8 +6,7 @@
 | Manutenção de Questões | | |CRUD |
 | Manutenção de Exames | | CRUD| |
 | Manutenção de Notas | | CRUD | |
-| Visualizar Ranking | R | | | 
-| Relatório de Prova | | R | |
+| Manutenção de Eventos | CRUD | | |
 
 ## Matriz Perfil x Funcionalidade
 | Funcionalidade | Aluno | Administrador |
