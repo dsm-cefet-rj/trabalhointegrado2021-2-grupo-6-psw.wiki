@@ -1,13 +1,13 @@
 # SimulaFácil
 ## Matriz CRUD
 
-| Funcionalidade  | Evento | Assinatura | Exame | Questão |
-| --------------- | ---|--- | ---|--- |
-| Manutenção de Questões | | | |CRUD |
-| Manutenção de Exames | | | CRUD| |
-| Manutenção de Notas | | | CRUD | |
-| Visualizar Ranking | R ||| | 
-| Relatório de Prova | | | R | |
+| Funcionalidade  | Evento | Exame | Questão |
+| --------------- | ---| ---|--- |
+| Manutenção de Questões | | |CRUD |
+| Manutenção de Exames | | CRUD| |
+| Manutenção de Notas | | CRUD | |
+| Visualizar Ranking | R | | | 
+| Relatório de Prova | | R | |
 
 ## Matriz Perfil x Funcionalidade
 | Funcionalidade | Aluno | Administrador |
