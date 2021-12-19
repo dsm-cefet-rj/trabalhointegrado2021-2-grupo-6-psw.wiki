@@ -15,10 +15,7 @@ A opção “Prova Discursiva é bastante semelhante a opção “Iniciar Simula
 * Manutenção de Questões (CRUD)
 * Manutenção de Provas (CRUD)
 * Manutenção de Notas (CRUD)
-* Visualizar Ranking
-* Criar Prova Discursiva
-* Criar Prova Objetiva
-* Relatório de Prova
+* Manutenção de Eventos (CRUD)
 ### Entidades
 * Evento
 * Exame
