@@ -2,29 +2,30 @@
 Para o cálculo das despesas, consideramos uma equipe de desenvolvimento composta por 4 desenvolvedores júnior. Após um período de 5 meses para a criação do app, data prevista para seu lançamento, adicionamos um orçamento de R$1.500 mensal em marketing e divulgação. A App Store, da Apple, cobra 99 dolares (aproximadamente R$564) anuais para a permanência de um app. Já a PlayStore, da Google, cobra 25 dolares (aproximadamente R$143) uma única vez. 
 
 ## Despesas mensais
-![Despesas mensais](https://imagensbrasil.org/image/IYXRK)
+![Despesas mensais](https://imagensbrasil.org/images/2021/12/27/despesa-mensal.png)
 
 ## Despesas ocasionais
-![Despesas ocasionais](https://imagensbrasil.org/image/IYdQq)
+![Despesas ocasionais](https://imagensbrasil.org/images/2021/12/27/Despesa-ocasional.png)
 
 ## Tabela das despesas
-![Tabela das despesas](https://imagensbrasil.org/image/IYtXw)
+![Tabela das despesas](https://imagensbrasil.org/images/2021/12/27/Despesas-gerais.png)
+
 # Receitas
 Primeiramente, consideramos que nos primeiros 5 meses não haverá nenhuma renda, pois é o período de desenvolvimento do aplicativo.
 A receita do software ocorrerá através de 2 meios: os anúncios e uma assinatura Vip. Em relação ao primeiro, Google Ads paga R$10,20 a cada mil anúncios visualizados e 1,00 real a cada clique em seu anúncio. Já o segundo é uma assinatura do aplicativo garantindo mais conteúdos de provas, concursos públicos e a retirada destes anúncios, custando R$10,00 por mês. 
 Consideramos que cerca de 50% dos usuários adquiram a assinatura Vip, Churn rate de 10% e uma taxa de recomendação mensal de 5%  por parte dos usuários sobre o app.  Sobre os usuários que não são Vip, consideramos que cada um visualiza, em média, 100 anúncios por mês e, destes, 5 são clicados.
 
 ## Tabela das receitas
-![Tabela das receitas](https://imagensbrasil.org/image/IY8ap)
+![Tabela das receitas](https://imagensbrasil.org/images/2021/12/27/Receita.png)
 
 # Valor Presente Líquido (VPL)
-![VPL](https://imagensbrasil.org/image/IYEfi)
+![VPL](https://imagensbrasil.org/images/2021/12/27/VPL.png)
 Considerando a taxa anual de 4,25%
 
 ![VPL total](https://imagensbrasil.org/images/2021/12/27/VPL-total.png)
 
 ## Dados complementares
-![Dados complementares](https://imagensbrasil.org/image/IYMpz)
+![Dados complementares](https://imagensbrasil.org/images/2021/12/27/Dados-complementares.png)
 
 # Benefícios
 ￭ **Domínio do tempo de prova:** é um dos quesitos que muitos alunos têm medo, mas o Simula Fácil tem a opção de cronometrar o tempo utilizado no simulado, tornando possível gerenciar melhor o tempo na hora de fazer a prova. 
