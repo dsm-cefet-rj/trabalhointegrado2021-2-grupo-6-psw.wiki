@@ -2,30 +2,29 @@
 Para o cálculo das despesas, consideramos uma equipe de desenvolvimento composta por 4 desenvolvedores júnior. Após um período de 5 meses para a criação do app, data prevista para seu lançamento, adicionamos um orçamento de R$1.500 mensal em marketing e divulgação. A App Store, da Apple, cobra 99 dolares (aproximadamente R$564) anuais para a permanência de um app. Já a PlayStore, da Google, cobra 25 dolares (aproximadamente R$143) uma única vez. 
 
 ## Despesas mensais
-![](https://www.google.com.br/imgres?imgurl=https%3A%2F%2Fciclovivo.com.br%2Fwp-content%2Fuploads%2F2018%2F10%2FiStock-536613027.jpg&imgrefurl=https%3A%2F%2Fciclovivo.com.br%2Fvida-sustentavel%2Fequilibrio%2Fde-um-respiro-19-imagens-que-trazem-paz%2F&tbnid=mNE4hy1Rh-sL7M&vet=12ahUKEwiYtYSig4P1AhXxCrkGHe4EA3EQMygAegUIARDJAQ..i&docid=qzv3t14B6znotM&w=1254&h=836&itg=1&q=imagens&ved=2ahUKEwiYtYSig4P1AhXxCrkGHe4EA3EQMygAegUIARDJAQ)
+![Despesas mensais](https://imagensbrasil.org/image/IYXRK)
 
 ## Despesas ocasionais
-![Despesas ocasionais](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.2&permmsgid=msg-a:r1725832826101707612&th=17df9a80d399d7cf&view=att&disp=safe&realattid=f_kxo1nqxy0)
+![Despesas ocasionais](https://imagensbrasil.org/image/IYdQq)
 
 ## Tabela das despesas
-![Tabela das despesas](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.1&permmsgid=msg-a:r1725832826101707612&th=17df9a80d399d7cf&view=att&disp=safe&realattid=f_kxo1nqye1)
-
+![Tabela das despesas](https://imagensbrasil.org/image/IYtXw)
 # Receitas
 Primeiramente, consideramos que nos primeiros 5 meses não haverá nenhuma renda, pois é o período de desenvolvimento do aplicativo.
 A receita do software ocorrerá através de 2 meios: os anúncios e uma assinatura Vip. Em relação ao primeiro, Google Ads paga R$10,20 a cada mil anúncios visualizados e 1,00 real a cada clique em seu anúncio. Já o segundo é uma assinatura do aplicativo garantindo mais conteúdos de provas, concursos públicos e a retirada destes anúncios, custando R$10,00 por mês. 
 Consideramos que cerca de 50% dos usuários adquiram a assinatura Vip, Churn rate de 10% e uma taxa de recomendação mensal de 5%  por parte dos usuários sobre o app.  Sobre os usuários que não são Vip, consideramos que cada um visualiza, em média, 100 anúncios por mês e, destes, 5 são clicados.
 
 ## Tabela das receitas
-![Tabela das receitas](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.2&permmsgid=msg-a:r3528424804227613051&th=17df9ada36b7f8c4&view=att&disp=safe&realattid=f_kxo1vmds1)
+![Tabela das receitas](https://imagensbrasil.org/image/IY8ap)
 
 # Valor Presente Líquido (VPL)
-![VPL](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.1&permmsgid=msg-a:r3528424804227613051&th=17df9ada36b7f8c4&view=att&disp=safe&realattid=f_kxo1vmeb3)
+![VPL](https://imagensbrasil.org/image/IYEfi)
 Considerando a taxa anual de 4,25%
 
-![VPL total](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.3&permmsgid=msg-a:r3528424804227613051&th=17df9ada36b7f8c4&view=att&disp=safe&realattid=f_kxo1vme12)
+![VPL total](https://imagensbrasil.org/image/IYHeC)
 
 ## Dados complementares
-![Tabela auxiliar](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.4&permmsgid=msg-a:r3528424804227613051&th=17df9ada36b7f8c4&view=att&disp=safe&realattid=f_kxo1vmdd0)
+![Dados complementares](https://imagensbrasil.org/image/IYMpz)
 
 # Benefícios
 ￭ **Domínio do tempo de prova:** é um dos quesitos que muitos alunos têm medo, mas o Simula Fácil tem a opção de cronometrar o tempo utilizado no simulado, tornando possível gerenciar melhor o tempo na hora de fazer a prova. 
