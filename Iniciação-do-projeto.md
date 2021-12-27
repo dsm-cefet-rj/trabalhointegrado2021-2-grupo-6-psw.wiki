@@ -2,7 +2,7 @@
 Para o cálculo das despesas, consideramos uma equipe de desenvolvimento composta por 4 desenvolvedores júnior. Após um período de 5 meses para a criação do app, data prevista para seu lançamento, adicionamos um orçamento de R$1.500 mensal em marketing e divulgação. A App Store, da Apple, cobra 99 dolares (aproximadamente R$564) anuais para a permanência de um app. Já a PlayStore, da Google, cobra 25 dolares (aproximadamente R$143) uma única vez. 
 
 ## Despesas mensais
-![Despesa mensal](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.1&permmsgid=msg-a:r3333609257918339871&th=17df9a4d21e68e30&view=att&disp=safe&realattid=f_kxo1j84o0)
+![](https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-grupo-6-psw/blob/main/Telas/CusDisc.png)
 
 ## Despesas ocasionais
 ![Despesas ocasionais](https://mail.google.com/mail/u/1?ui=2&ik=a59985511a&attid=0.2&permmsgid=msg-a:r1725832826101707612&th=17df9a80d399d7cf&view=att&disp=safe&realattid=f_kxo1nqxy0)
