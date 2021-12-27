@@ -21,7 +21,7 @@ Consideramos que cerca de 50% dos usuários adquiram a assinatura Vip, Churn rat
 ![VPL](https://imagensbrasil.org/image/IYEfi)
 Considerando a taxa anual de 4,25%
 
-![VPL total](https://imagensbrasil.org/image/IYHeC)
+![VPL total](https://imagensbrasil.org/images/2021/12/27/VPL-total.png)
 
 ## Dados complementares
 ![Dados complementares](https://imagensbrasil.org/image/IYMpz)
