@@ -18,4 +18,4 @@ A comunicação entre os membros ocorrerá da seguinte forma:
 ![Análise qualitativa](https://imagensbrasil.org/images/2022/01/24/Analise-qualitativa.png)
 
 ## Análise quantitativa de riscos
-![Análise quantitativa](https://imagensbrasil.org/images/2022/01/24/Analise-quantitativa.png)
+![Analise quantitativa](https://imagensbrasil.org/images/2022/01/31/Analise_quantitativa.png)
